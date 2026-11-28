@@ -1,0 +1,33 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,"Noto Sans Kannada","Noto Sans Devanagari",sans-serif;background:#f3f6f4;color:#1b2a22;font-size:16px}
+header{background:#0b6e4f;color:#fff;padding:10px 12px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+header b{flex:1;font-size:18px}
+header select,header button{font-size:14px;padding:6px;border-radius:6px;border:0}
+#badge{font-size:12px;background:#fff3;padding:2px 6px;border-radius:10px}
+nav{display:flex;overflow-x:auto;background:#fff;border-bottom:1px solid #d5ddd8;position:sticky;top:0}
+nav button{flex:none;padding:12px 14px;border:0;background:none;font-size:15px;border-bottom:3px solid transparent}
+nav button.on{border-color:#0b6e4f;color:#0b6e4f;font-weight:700}
+main{padding:12px;max-width:760px;margin:auto}
+.card{background:#fff;border-radius:10px;padding:12px;margin:10px 0;box-shadow:0 1px 3px #0001}
+.login{max-width:360px;margin:12vh auto;padding:0 16px}
+label{display:block;margin:8px 0;font-size:14px}
+input,select,textarea{width:100%;padding:10px;font-size:16px;border:1px solid #b9c5be;border-radius:8px;background:#fff;margin-top:4px}
+input[type=checkbox],input[type=radio]{width:auto;margin-right:8px}
+button{cursor:pointer;font-size:16px}
+form>button,.card>button,.chips button,.btn{background:#0b6e4f;color:#fff;border:0;border-radius:8px;padding:10px 14px;margin:6px 6px 0 0}
+.chips{display:flex;flex-wrap:wrap;gap:4px}
+.danger{background:#b3261e!important}
+.row{display:flex;justify-content:space-between;align-items:center;padding:10px 4px;border-bottom:1px solid #e4ebe7;background:#fff}
+.opt{display:block;padding:8px;border:1px solid #d5ddd8;border-radius:8px;margin:6px 0}
+.body{white-space:pre-wrap}
+video{width:100%;border-radius:8px;margin-top:8px}
+table{width:100%;border-collapse:collapse;background:#fff;font-size:14px}
+td,th{padding:8px;border-bottom:1px solid #e4ebe7;text-align:left}
+.scroll{overflow-x:auto}
+.err{color:#b3261e}.good{color:#0b6e4f}
+small{color:#5b6b62;margin-left:6px}
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#222;color:#fff;padding:10px 16px;border-radius:20px;z-index:9}
+
+.big{display:block;width:100%;padding:18px;margin:14px 0;font-size:18px;border:0;border-radius:12px;background:#0b6e4f;color:#fff}
+.big.alt{background:#1d4e89}
+.link{background:none;border:0;color:#0b6e4f;text-decoration:underline;padding:10px 0;font-size:15px}

@@ -1,0 +1,6 @@
+{
+  "appId": "org.vidyamitra.app",
+  "appName": "Vidya Mitra",
+  "webDir": "www",
+  "server": { "androidScheme": "https" }
+}
